@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeVoice</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QR Code -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+<div class="overlay">
+
+    <div class="container">
+
+        <h1>SafeVoice</h1>
+
+        <p class="intro">
+            Helping people recognize bullying and seek support.
+        </p>
+
+        <!-- Quiz Section -->
+        <div class="card">
+
+            <h2>Bullying Detection Quiz</h2>
+
+            <div class="question">
+                <p>1. Do people insult you repeatedly?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>2. Are you excluded from groups?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>3. Do people spread rumors about you?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>4. Do you feel unsafe around certain people?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>5. Are you mocked online or in person?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>6. Do people laugh at you intentionally?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>7. Are you threatened by someone?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>8. Do people avoid sitting with you?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>9. Do you feel emotionally hurt by others often?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <div class="question">
+                <p>10. Are you repeatedly targeted by the same people?</p>
+                <button class="yes" onclick="answer(2)">Yes</button>
+                <button class="no" onclick="answer(0)">No</button>
+            </div>
+
+            <button class="result-btn" onclick="showResult()">
+                Show Result
+            </button>
+
+            <h2 id="result"></h2>
+
+        </div>
+
+        <!-- Guidance -->
+        <div class="card">
+
+            <h2>Support & Guidance</h2>
+
+            <ul>
+                <li>Talk to a trusted adult or teacher.</li>
+                <li>Stay close to supportive friends.</li>
+                <li>Remember that bullying is never acceptable.</li>
+                <li>Seek counseling support if needed.</li>
+            </ul>
+
+        </div>
+
+        <!-- QR -->
+        <div class="card">
+
+            <h2>QR Code Access</h2>
+
+            <div id="qrcode"></div>
+
+        </div>
+
+        <!-- Feedback -->
+        <div class="card">
+
+            <h2>Feedback Section</h2>
+
+            <input type="text" placeholder="Your Name">
+
+            <textarea placeholder="Write your feedback here..."></textarea>
+
+            <button class="submit-btn">
+                Submit Feedback
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
